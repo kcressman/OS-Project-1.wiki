@@ -1,1 +1,3 @@
 A page that provides a detailed explanation of each scheduling methodology you chose to use, and a justification of each choice.
+
+Our choices for scheduling are First-In-First-Out (hereafter referred to as FIFO) and Round Robin (referred to as RR.) We choose these two because there will be a large difference in turnaround time which will really show how much of a difference your choice in scheduler makes.
