@@ -6,3 +6,11 @@ A page that provides a presentation and thorough discussion of results for each 
 - Statistics on the 40 processes such as average service time and memory requirements
 - Any other statistics and results you found interesting or unexpected
 - The seed values you used when you ran your experiments
+
+Scenario 1 FIFO:
+  Total Turnaround Time: 178,690,809,540,532 Cycles
+  Average Turnaround Time: ~ 4*10^12 Cycles
+  Average Wait Time: 4,467,267,738,513 Cycles
+  Scheduling Order: Chronological
+  Seed Value: 0
+  
