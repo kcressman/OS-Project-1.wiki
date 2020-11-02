@@ -1,0 +1,165 @@
+ID Number: 1
+  Service Time: 1597942254104 Cycles
+  Memory Requirement: 8GB
+  Wait Time: 0 Cycles
+  Total Time in System: 1597942254104 Cycles
+ID Number: 2
+  Service Time: 395699916823 Cycles
+  Memory Requirement: 5GB
+  Wait Time: 1597942254104 Cycles
+  Total Time in System: 395699916823 Cycles
+ID Number: 3
+  Service Time: 5422855018026 Cycles
+  Memory Requirement: 1GB
+  Wait Time: 1993642170927 Cycles
+  Total Time in System: 5422855018026 Cycles
+ID Number: 4
+  Service Time: 6315288292703 Cycles
+  Memory Requirement: 4GB
+  Wait Time: 7416497188953 Cycles
+  Total Time in System: 6315288292703 Cycles
+ID Number: 5
+  Service Time: 8422607880073 Cycles
+  Memory Requirement: 8GB
+  Wait Time: 13731785481656 Cycles
+  Total Time in System: 8422607880073 Cycles
+ID Number: 7
+  Service Time: 9304312956348 Cycles
+  Memory Requirement: 3GB
+  Wait Time: 26385881363030 Cycles
+  Total Time in System: 9304312956348 Cycles
+ID Number: 8
+  Service Time: 2546158352974 Cycles
+  Memory Requirement: 4GB
+  Wait Time: 35690194319378 Cycles
+  Total Time in System: 2546158352974 Cycles
+ID Number: 9
+  Service Time: 7901897117674 Cycles
+  Memory Requirement: 6GB
+  Wait Time: 38236352672352 Cycles
+  Total Time in System: 7901897117674 Cycles
+ID Number: 10
+  Service Time: 5576810503106 Cycles
+  Memory Requirement: 3GB
+  Wait Time: 46138249790026 Cycles
+  Total Time in System: 5576810503106 Cycles
+ID Number: 12
+  Service Time: 5645501408525 Cycles
+  Memory Requirement: 2GB
+  Wait Time: 53173227601758 Cycles
+  Total Time in System: 5645501408525 Cycles
+ID Number: 13
+  Service Time: 1501662031926 Cycles
+  Memory Requirement: 1GB
+  Wait Time: 58818729010283 Cycles
+  Total Time in System: 1501662031926 Cycles
+ID Number: 14
+  Service Time: 5544081373729 Cycles
+  Memory Requirement: 6GB
+  Wait Time: 60320391042209 Cycles
+  Total Time in System: 5544081373729 Cycles
+ID Number: 15
+  Service Time: 3881537160348 Cycles
+  Memory Requirement: 8GB
+  Wait Time: 65864472415938 Cycles
+  Total Time in System: 3881537160348 Cycles
+ID Number: 17
+  Service Time: 4761691475027 Cycles
+  Memory Requirement: 3GB
+  Wait Time: 71543956819332 Cycles
+  Total Time in System: 4761691475027 Cycles
+ID Number: 18
+  Service Time: 9804075473906 Cycles
+  Memory Requirement: 8GB
+  Wait Time: 76305648294359 Cycles
+  Total Time in System: 9804075473906 Cycles
+ID Number: 19
+  Service Time: 1595438541324 Cycles
+  Memory Requirement: 6GB
+  Wait Time: 86109723768265 Cycles
+  Total Time in System: 1595438541324 Cycles
+ID Number: 20
+  Service Time: 7677716378752 Cycles
+  Memory Requirement: 7GB
+  Wait Time: 87705162309589 Cycles
+  Total Time in System: 7677716378752 Cycles
+ID Number: 22
+  Service Time: 3167304525954 Cycles
+  Memory Requirement: 8GB
+  Wait Time: 97108462674635 Cycles
+  Total Time in System: 3167304525954 Cycles
+ID Number: 23
+  Service Time: 3998044382443 Cycles
+  Memory Requirement: 4GB
+  Wait Time: 100275767200589 Cycles
+  Total Time in System: 3998044382443 Cycles
+ID Number: 24
+  Service Time: 5159404620848 Cycles
+  Memory Requirement: 4GB
+  Wait Time: 104273811583032 Cycles
+  Total Time in System: 5159404620848 Cycles
+ID Number: 25
+  Service Time: 1154392225399 Cycles
+  Memory Requirement: 7GB
+  Wait Time: 109433216203880 Cycles
+  Total Time in System: 1154392225399 Cycles
+ID Number: 27
+  Service Time: 1952088263917 Cycles
+  Memory Requirement: 5GB
+  Wait Time: 112026571979986 Cycles
+  Total Time in System: 1952088263917 Cycles
+ID Number: 28
+  Service Time: 8429656860018 Cycles
+  Memory Requirement: 7GB
+  Wait Time: 113978660243903 Cycles
+  Total Time in System: 8429656860018 Cycles
+ID Number: 29
+  Service Time: 5295091086194 Cycles
+  Memory Requirement: 5GB
+  Wait Time: 122408317103921 Cycles
+  Total Time in System: 5295091086194 Cycles
+ID Number: 30
+  Service Time: 5330655578880 Cycles
+  Memory Requirement: 1GB
+  Wait Time: 127703408190115 Cycles
+  Total Time in System: 5330655578880 Cycles
+ID Number: 32
+  Service Time: 2783462394901 Cycles
+  Memory Requirement: 5GB
+  Wait Time: 142536816836239 Cycles
+  Total Time in System: 2783462394901 Cycles
+ID Number: 33
+  Service Time: 3014488742148 Cycles
+  Memory Requirement: 1GB
+  Wait Time: 145320279231140 Cycles
+  Total Time in System: 3014488742148 Cycles
+ID Number: 34
+  Service Time: 698634167547 Cycles
+  Memory Requirement: 2GB
+  Wait Time: 148334767973288 Cycles
+  Total Time in System: 698634167547 Cycles
+ID Number: 35
+  Service Time: 472936090938 Cycles
+  Memory Requirement: 4GB
+  Wait Time: 149033402140835 Cycles
+  Total Time in System: 472936090938 Cycles
+ID Number: 37
+  Service Time: 7730284029553 Cycles
+  Memory Requirement: 6GB
+  Wait Time: 158429683538193 Cycles
+  Total Time in System: 7730284029553 Cycles
+ID Number: 38
+  Service Time: 751171992216 Cycles
+  Memory Requirement: 1GB
+  Wait Time: 166159967567746 Cycles
+  Total Time in System: 751171992216 Cycles
+ID Number: 39
+  Service Time: 2745555916674 Cycles
+  Memory Requirement: 6GB
+  Wait Time: 166911139559962 Cycles
+  Total Time in System: 2745555916674 Cycles
+ID Number: 40
+  Service Time: 9034014063896 Cycles
+  Memory Requirement: 3GB
+  Wait Time: 169656695476636 Cycles
+  Total Time in System: 9034014063896 Cycles
