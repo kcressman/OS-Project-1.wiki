@@ -22,3 +22,14 @@ Scenario 1 RR:
   Scheduling Order: Chronological
   "Stats and Results":https://github.com/kcressman/OS-Project-1/wiki/Scenario-1-RR
   Seed Value: 0
+
+Scenario 3 FIFO:
+  Average Wait Time: 87,418,729,412,990 Cycles
+  Average Turnaround Time: 91,885,997,151,504 Cycles
+  Seed Value: 0
+
+Scenario 3 RR:
+  Average Wait Time: 107,646,285,458,093 Cycles
+  Average Turnaround Time: 112,113,553,196,606 Cycles
+  Seed Value: 0
+
