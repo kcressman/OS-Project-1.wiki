@@ -20,6 +20,5 @@ Scenario 1 RR:
   Average Turnaround Time: ~ 1*10^13 Cycles
   Average Wait Time: 3,291,413,798,151 Cycles
   Scheduling Order: Chronological
-  Scheduling Order: Chronological
   "Stats and Results":https://github.com/kcressman/OS-Project-1/wiki/Scenario-1-RR
   Seed Value: 0
