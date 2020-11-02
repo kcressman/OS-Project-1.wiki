@@ -25,8 +25,11 @@ Scenario 1 RR:
 
 Scenario 2 FIFO:
   Average Wait Time: 4,467,267,738,513
-  Average Turnaround Time: 
+  Average Turnaround Time: 4,467,267,738,513
   Seed Value: 0
+
+Scenario 2 RR:
+  Incomplete
 
 Scenario 3 FIFO:
   Average Wait Time: 87,418,729,412,990 Cycles
