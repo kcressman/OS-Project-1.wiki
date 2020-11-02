@@ -12,5 +12,14 @@ Scenario 1 FIFO:
   Average Turnaround Time: ~ 4*10^12 Cycles
   Average Wait Time: 4,467,267,738,513 Cycles
   Scheduling Order: Chronological
+  "Stats and Results":https://github.com/kcressman/OS-Project-1/wiki/Scenario-1-FIFO
   Seed Value: 0
+
+Scenario 1 RR:
+  Total Turnaround Time: 796,522,139,152,670 Cycles
+  Average Turnaround Time: ~ 1*10^13 Cycles
+  Average Wait Time: 3,291,413,798,151 Cycles
+  Scheduling Order: Chronological
+  Scheduling Order: Chronological
   
+  Seed: 0
